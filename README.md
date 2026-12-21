@@ -2,6 +2,8 @@
 
 An archive of exported maps from *Project: Playtime*, packaged as `.zip` archives containing untextured `.blend` files. Built for fangame developers, 3D artists, and fans who want a solid foundation to work from.
 
+> **Unreal Engine Import Tip:** Make sure to **disable Nanite** when importing these meshes into Unreal Engine.
+
 ---
 
 ## Overview
